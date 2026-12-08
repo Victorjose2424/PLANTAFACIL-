@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'Public Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F4F6F9;
+    color: #111827;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.blueprint-grid-bg {
+  background-color: #FFFFFF;
+  background-image:
+    linear-gradient(to right, rgba(11, 79, 138, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 79, 138, 0.06) 1px, transparent 1px),
+    linear-gradient(to right, rgba(11, 79, 138, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(11, 79, 138, 0.12) 1px, transparent 1px);
+  background-size: 20px 20px, 20px 20px, 100px 100px, 100px 100px;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

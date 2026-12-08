@@ -1,0 +1,6 @@
+{
+  "name": "PlantaFácil Obra",
+  "description": "Aplicativo técnico offline-first para levantamentos arquitetónicos as-built em obra com exportação em DXF e PDF técnico.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
